@@ -2,7 +2,9 @@
 
 ![rgt](/files/rgt.png)
 
-The **robot grinding testbed** (_RGT_) is a workcell to explore research areas of robotic grinding. A few areas of research that groups are actively working on are listed below:
+The **robot grinding testbed** (_RGT_) is a research workcell for robotic grinding and polishing, enabling research at the intersection of manufacturing, robotics, and artificial intelligence. Multiple robot arms, automatic tool changes, and a range of sensors allow multiple projects to run in parallel. The research objectives include surface inspection, automated scan and plan, developing digital twin models of the grinding process, and supporting human expertise in the grinding process. The testbed produces open-source algorithms and serves as a platform for demonstrating manufacturing concepts to industry.
+
+A few areas of research that groups are actively working on are listed below:
 
 * **Digitally Manufactured Fluidic Sensing For More Fluid Digital Manufacturing**\
 Designs and vascularizes 3D-printed fluidic sensors within flexible lattices to enable real-time force and vibration feedback during grinding.
